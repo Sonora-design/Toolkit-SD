@@ -1008,6 +1008,7 @@ function render() {
 				<div>
 					<h2 class="sde-title">Doorsturen na in- en uitloggen</h2>
 					<p class="sde-intro">Per rol een pad op deze site, bv. <code>/dashboard/</code>. Leeg = de standaard van WordPress.</p>
+					<p class="sde-hint">Wie de rol Administrator heeft, volgt enkel de regel voor Administrator. Heeft iemand meerdere andere rollen (bv. Manager en Editor), dan geldt de bovenste rol in de tabel die een pad heeft.</p>
 				</div>
 				<?php toggle( '', ! empty( $s['modules']['login_redirect'] ), 'Module aan', '', 'data-mirror="login_redirect"' ); ?>
 			</div>

@@ -1,5 +1,10 @@
 # Toolkit SD – changelog
 
+## 1.8.1 – 2026-11-30
+
+- Doorsturen: een eigen rol met rechten om de site in te stellen, zoals Manager, volgt weer zijn eigen regel. Enkel wie de rol Administrator heeft, volgt enkel de regel voor Administrator.
+- Doorsturen: heeft iemand meerdere rollen zonder Administrator (bv. Manager en Editor), dan geldt de bovenste rol in de tabel die een pad heeft. Dat staat nu ook op de pagina "Doorsturen".
+
 ## 1.8.0 – 2026-11-27
 
 - Nieuwe module **Publieke preview van concepten** (staat standaard uit). Deel een concept, een bericht in afwachting of een ingepland bericht via een geheime link. Wie de link heeft, ziet het zonder in te loggen.
